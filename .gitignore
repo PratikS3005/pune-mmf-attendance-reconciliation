@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Data & SQLite
+*.sqlite3
+*.db
+!data/sample_schema.db
+exports/*.xlsx
+
+# Streamlit
+.streamlit/
+
+# Environment & IDE
+.vscode/
+.idea/
+.DS_Store
